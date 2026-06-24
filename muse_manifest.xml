@@ -1,0 +1,263 @@
+<manifest alg="2" build="2017.0.0.363" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster" exportTarget="other" domain="distec.net" resolutions="1x" timestamp="1504315214089">
+  <folder name="css">
+    <file name="site_global.css" crc="475449116"/>
+    <file name="master_c-pag-maestra.css" crc="365507721" ref="noticias"/>
+    <file name="master_a-pag-maestra.css" crc="474708478" ref="contactenos:distec:marcas:index"/>
+    <file name="contactenos.css" crc="3808128069" ref="contactenos"/>
+    <file name="iefonts_contactenos.css" crc="150842768" ref="contactenos"/>
+    <file name="productos.css" crc="4213611860" ref="productos"/>
+    <file name="iefonts_productos.css" crc="280796219" ref="productos"/>
+    <file name="guest.css" crc="3888362723" ref="guest"/>
+    <file name="iefonts_guest.css" crc="4102526976" ref="guest"/>
+    <file name="saf.css" crc="4178460288" ref="saf"/>
+    <file name="iefonts_saf.css" crc="197036325" ref="saf"/>
+    <file name="proxim.css" crc="3833306891" ref="proxim"/>
+    <file name="iefonts_proxim.css" crc="4153039473" ref="proxim"/>
+    <file name="xmart.css" crc="222532213" ref="xmart"/>
+    <file name="iefonts_xmart.css" crc="359581387" ref="xmart"/>
+    <file name="tkh.css" crc="342824150" ref="tkh"/>
+    <file name="iefonts_tkh.css" crc="5713354" ref="tkh"/>
+    <file name="repeatit.css" crc="4053298939" ref="repeatit"/>
+    <file name="iefonts_repeatit.css" crc="16331905" ref="repeatit"/>
+    <file name="distec.css" crc="4018311367" ref="distec"/>
+    <file name="iefonts_distec.css" crc="3997623713" ref="distec"/>
+    <file name="marcas.css" crc="3936522718" ref="marcas"/>
+    <file name="iefonts_marcas.css" crc="353204340" ref="marcas"/>
+    <file name="cambium.css" crc="3763028669" ref="cambium"/>
+    <file name="iefonts_cambium.css" crc="177631356" ref="cambium"/>
+    <file name="noticias.css" crc="498403549" ref="noticias"/>
+    <file name="iefonts_noticias.css" crc="91938080" ref="noticias"/>
+    <file name="index.css" crc="4139770101" ref="index"/>
+    <file name="iefonts_index.css" crc="394022228" ref="index"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="museutils.js" crc="163421577" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="whatinput.js" crc="86476730" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="museconfig.js" crc="168988563" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="webpro.js" crc="3848665353" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="musewpslideshow.js" crc="4041717617" ref="phone>index:phone>distec:phone>productos:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="jquery.museoverlay.js" crc="36492500" ref="phone>index:phone>distec:phone>productos:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="touchswipe.js" crc="404375771" ref="phone>index:phone>distec:phone>productos:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="379354253" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="jquery.watch.js" crc="104486786" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="jquery.musemenu.js" crc="146495465" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="musewpdisclosure.js" crc="4275188064" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos"/>
+    <file name="form_check.php" crc="158155501" ref="phone>index"/>
+    <file name="form_throttle.php" crc="3992970984" ref="phone>index"/>
+    <file name="form_process.php" crc="4078697226" ref="phone>index"/>
+    <file name="form-u19826.php" crc="3820039549" ref="phone>index"/>
+    <file name="jquery.scrolleffects.js" crc="4065090679" ref="phone>index:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="require.js" crc="244322403" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>cambium:tablet>guest:tablet>proxim:tablet>saf:tablet>tkh:tablet>xmart:tablet>repeatit:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="form-u27257.php" crc="66845103" ref="phone>contactenos"/>
+    <file name="form-u19275.php" crc="4123458349" ref="tablet>index"/>
+    <file name="form-u26857.php" crc="492654466" ref="tablet>contactenos"/>
+    <file name="form-u1269.php" crc="102369368" ref="index"/>
+    <file name="form-u10046.php" crc="392885685" ref="contactenos"/>
+  </folder>
+  <folder name="images">
+    <file name="a-pag-maestra-favicon.ico" crc="3839715448" ref="phone>index"/>
+    <file name="a.jpg" crc="4123735694" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:phone>distec:phone>productos:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="b.jpg" crc="4277827463" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="c.jpg" crc="501075828" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="d.jpg" crc="4160369406" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:phone>distec:phone>productos:phone>marcas:phone>noticias:phone>contactenos:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="logo-distec-blanco.png" crc="3921961117" seo="true" ref="phone>index:phone>marcas:tablet>index:tablet>marcas:index:marcas"/>
+    <file name="visualeditor_-_icon_-_menusvg-u20304-3-fr.png" crc="3798367665" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos"/>
+    <file name="multiplication-symbol-icon-0910125830-u20304-3-a-fr.png" crc="150491539" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos"/>
+    <file name="logo-distec-u19887-fr.png" crc="54557650" ref="phone>index:phone>distec:phone>productos:phone>cambium:phone>guest:phone>proxim:phone>saf:phone>tkh:phone>xmart:phone>repeatit:phone>marcas:phone>noticias:phone>contactenos"/>
+    <file name="community_icon.png" crc="3848875369" ref="phone>index:tablet>index:index"/>
+    <file name="users_icon.png" crc="4267387239" ref="phone>index:tablet>index:index"/>
+    <file name="mobile_icon.png" crc="4098283517" ref="phone>index:tablet>index:index"/>
+    <file name="15.jpg" crc="166569703" ref="phone>index:tablet>index:index"/>
+    <file name="10.jpg" crc="4046398048" ref="phone>index:tablet>index:index"/>
+    <file name="logos-pie-u19823-fr.jpg" crc="4211285476" ref="phone>index"/>
+    <file name="images1.jpg" crc="39580176" ref="phone>index:phone>noticias:tablet>index:tablet>productos:tablet>noticias:index:noticias:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="images2.jpg" crc="3783991255" ref="phone>index:phone>noticias:tablet>index:tablet>productos:tablet>noticias:index:noticias:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="images3.jpg" crc="4098868267" ref="phone>index:phone>noticias:tablet>index:tablet>productos:tablet>noticias:index:noticias:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="images4.jpg" crc="4105136775" ref="phone>index:phone>noticias:tablet>index:tablet>productos:tablet>noticias:index:noticias:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="images5.jpg" crc="457535758" ref="phone>index:phone>noticias:tablet>index:tablet>productos:tablet>noticias:index:noticias:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="logo-distec.png" crc="505027812" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="005-facebook.png" crc="391216972" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="004-gorjeo.png" crc="4062358460" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="001-linkedin.png" crc="3888806739" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="002-youtube.png" crc="3993881744" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="003-instagram.png" crc="3783636548" ref="phone>index:phone>noticias:tablet>index:tablet>noticias:index:noticias"/>
+    <file name="cabezera1.jpg" crc="430797149" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="nosotros.jpg" crc="38291305" ref="phone>distec:tablet>distec:distec"/>
+    <file name="logo-distec2.png" crc="535521592" ref="phone>distec:tablet>index:tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos:index:distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="guatemala2-u23032-fr.jpg" crc="431718320" ref="phone>distec"/>
+    <file name="01_01_00375x375.jpg" crc="3946964151" seo="true" ref="phone>distec"/>
+    <file name="02_07_00375x375.jpg" crc="3781510835" seo="true" ref="phone>distec"/>
+    <file name="ap-9100r-proxim.jpg" crc="48391189" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="cnmedusa_cambium.png" crc="194098201" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="epmp2000_cambium.png" crc="4154360255" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="force-180-cambium.jpg" crc="4093744561" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="guest-internet-hotspot-gateway-gis-r4.jpg" crc="477702010" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="guest-internet-hotspot-gateway-gis-r10.jpg" crc="200398398" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="guest-internet-hotspot-gateway-gis-tp1.jpg" crc="4071591795" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="gx-810-proxim.jpg" crc="508047158" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="mp-10100-cpe-proxim.jpg" crc="4023452773" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="photo-sensor-th-480.jpg" crc="239491447" seo="true" ref="phone>distec:tablet>distec"/>
+    <file name="qb-820-proxim.jpg" crc="324871910" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="qb-9100-proxim.jpg" crc="201180336" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="qb-10100l-proxim.jpg" crc="4090648189" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="sa-bc820h1-f-rugged-fixed-ip-camera_m.png" crc="4206903252" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="sa-bc820h1-tc620-d-rugged-dual-ptz_m.png" crc="280311722" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="sa-hsd820v2h3-mdc-rugged-ip-1080p-60fps-ptz-marine-dome-camera_m.png" crc="288225484" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="xp-10100-proxim.jpg" crc="3990089925" seo="true" ref="phone>distec:tablet>distec:distec"/>
+    <file name="b-pag-maestra-favicon.ico" crc="3839715448" ref="phone>productos"/>
+    <file name="b2.jpg" crc="124570049" seo="true" ref="phone>productos:tablet>productos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="images1-u24056-fr.jpg" crc="344923081" ref="phone>productos"/>
+    <file name="images2-u24053-fr.jpg" crc="3772356226" ref="phone>productos"/>
+    <file name="images3-u24125-fr.jpg" crc="3860601902" ref="phone>productos"/>
+    <file name="images4-u24062-fr.jpg" crc="3802013037" ref="phone>productos"/>
+    <file name="images5-u24063-fr.jpg" crc="333044892" ref="phone>productos"/>
+    <file name="logo-distec-u24066-fr.png" crc="3868303976" ref="phone>productos"/>
+    <file name="005-facebook-u24075-fr.png" crc="3856142794" ref="phone>productos:tablet>productos"/>
+    <file name="004-gorjeo-u24067-fr.png" crc="3818973289" ref="phone>productos:tablet>productos"/>
+    <file name="001-linkedin-u24072-fr.png" crc="418912237" ref="phone>productos:tablet>productos"/>
+    <file name="002-youtube-u24074-fr.png" crc="4263591925" ref="phone>productos:tablet>productos"/>
+    <file name="003-instagram-u24068-fr.png" crc="3779888256" ref="phone>productos:tablet>productos"/>
+    <file name="marcas.jpg" crc="268273978" seo="true" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="logo2.png" crc="68983710" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="logo-proxim.png" crc="4029882443" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="cambium-networks-logo.png" crc="3933502359" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="guest.png" crc="3967644630" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="logotkh.png" crc="525965947" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="logo-xmart-u25887-fr.png" crc="158708529" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="repeatit-icon.png" crc="4116907454" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="1.png" crc="4082169270" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="2.png" crc="438247654" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="3.png" crc="4082169270" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="gx-810.jpg" crc="508047158" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="mp-10100.jpg" crc="3851781747" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="mp-10100-cpe.jpg" crc="4023452773" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="force-180-cambium-u25917-fr.jpg" crc="3998463936" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="epmp2000_cambium-u25915-fr.png" crc="4129487466" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="cnmedusa_cambium-u25916-fr.png" crc="4217517483" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="guest-internet-hotspot-gateway-gis-r2.jpg" crc="3913792419" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="guest-internet-hotspot-gateway-gis-r102.jpg" crc="4202656185" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="guest-internet-hotspot-gateway-gis-r80.jpg" crc="446673356" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="12.png" crc="218105597" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="22.png" crc="427000833" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="32.png" crc="4206903252" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="01_01_00.jpg" crc="3919938437" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="02_04_00.jpg" crc="533747815" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="02_10_00.jpg" crc="270563112" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="tracker-menu-item.png" crc="2239619" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="trinity-menu.png" crc="3861502366" ref="phone>marcas:tablet>marcas:marcas"/>
+    <file name="c-pag-maestra-favicon.ico" crc="3839715448" ref="phone>noticias"/>
+    <file name="noticias.jpg" crc="3763524181" seo="true" ref="phone>noticias:tablet>noticias:noticias"/>
+    <file name="contacto.jpg" crc="378538733" seo="true" ref="phone>contactenos:tablet>contactenos:contactenos"/>
+    <file name="logos-pie.jpg" crc="124916297" ref="tablet>index:index"/>
+    <file name="logo-distec-blanco-u22448-fr.png" crc="4195580665" ref="tablet>distec:tablet>productos:tablet>marcas:tablet>noticias:tablet>contactenos"/>
+    <file name="logo-distec-u22494-fr.png" crc="3771170344" ref="tablet>distec"/>
+    <file name="guatemala2.jpg" crc="100232039" ref="tablet>distec:distec"/>
+    <file name="01_01_00385x385.jpg" crc="164973447" seo="true" ref="tablet>distec"/>
+    <file name="02_07_00385x385.jpg" crc="4102295011" seo="true" ref="tablet>distec"/>
+    <file name="logo-distec-u23593-fr.png" crc="130260089" ref="tablet>productos"/>
+    <file name="logo-distec-blanco-u1999-fr.png" crc="59313724" ref="distec:marcas:noticias:contactenos:productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="01_01_00-crop-u1927.jpg" crc="4267557331" ref="distec"/>
+    <file name="02_07_00-crop-u1915.jpg" crc="234003211" ref="distec"/>
+    <file name="photo-sensor-th-480-crop-u1907.jpg" crc="487233331" ref="distec"/>
+    <file name="4.png" crc="438247654" ref="marcas"/>
+    <file name="xp-10100.jpg" crc="3990089925" ref="marcas"/>
+    <file name="cnpilot_e500_w_pesp_cambium.png" crc="3889386808" ref="marcas"/>
+    <file name="guest-internet-hotspot-gateway-gis-tp12.jpg" crc="166387761" ref="marcas"/>
+    <file name="42.png" crc="401173362" ref="marcas"/>
+    <file name="photo-heatmaster-exbatt-low-1.jpg" crc="4205508818" ref="marcas"/>
+    <file name="logo-distec-u14112-fr.png" crc="4126877246" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="005-facebook-u14062-fr.png" crc="82862115" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="004-gorjeo-u14109-fr.png" crc="3762674885" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="001-linkedin-u14060-fr.png" crc="4065161023" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="002-youtube-u14110-fr.png" crc="61532373" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+    <file name="003-instagram-u14057-fr.png" crc="170104681" ref="productos:cambium:guest:proxim:saf:tkh:xmart:repeatit"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_c-pag-maestra.css" crc="239610028" ref="tablet>noticias"/>
+      <file name="master_a-pag-maestra.css" crc="60697181" ref="tablet>contactenos:tablet>marcas:tablet>index:tablet>distec"/>
+      <file name="guest.css" crc="3907093427" ref="tablet>guest"/>
+      <file name="proxim.css" crc="3907093427" ref="tablet>proxim"/>
+      <file name="saf.css" crc="3907093427" ref="tablet>saf"/>
+      <file name="tkh.css" crc="3907093427" ref="tablet>tkh"/>
+      <file name="xmart.css" crc="3907093427" ref="tablet>xmart"/>
+      <file name="repeatit.css" crc="3907093427" ref="tablet>repeatit"/>
+      <file name="contactenos.css" crc="176435034" ref="tablet>contactenos"/>
+      <file name="iefonts_contactenos.css" crc="447379480" ref="tablet>contactenos"/>
+      <file name="marcas.css" crc="4294963866" ref="tablet>marcas"/>
+      <file name="iefonts_marcas.css" crc="3882381950" ref="tablet>marcas"/>
+      <file name="noticias.css" crc="322623662" ref="tablet>noticias"/>
+      <file name="iefonts_noticias.css" crc="4178221748" ref="tablet>noticias"/>
+      <file name="index.css" crc="295265415" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="4142582644" ref="tablet>index"/>
+      <file name="distec.css" crc="101040215" ref="tablet>distec"/>
+      <file name="iefonts_distec.css" crc="4025672037" ref="tablet>distec"/>
+      <file name="productos.css" crc="341582161" ref="tablet>productos"/>
+      <file name="iefonts_productos.css" crc="15650967" ref="tablet>productos"/>
+      <file name="cambium.css" crc="3907093427" ref="tablet>cambium"/>
+    </folder>
+    <file name="index.html" crc="4036457981" seo="true" mt="1504311752179" redirect="true"/>
+    <file name="distec.html" crc="4133771272" seo="true" mt="1504311752179" redirect="true"/>
+    <file name="productos.html" crc="307140362" seo="true" mt="1504311938737" redirect="true"/>
+    <file name="cambium.html" crc="3911244756" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="guest.html" crc="3966508202" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="proxim.html" crc="4019764182" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="saf.html" crc="298919821" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="tkh.html" crc="3934881639" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="xmart.html" crc="368609134" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="repeatit.html" crc="252792060" seo="true" mt="1504066766125" redirect="false"/>
+    <file name="marcas.html" crc="3844791194" seo="true" mt="1504311752179" redirect="true"/>
+    <file name="noticias.html" crc="3901502855" seo="true" mt="1504311904230" redirect="true"/>
+    <file name="contactenos.html" crc="3987257726" seo="true" mt="1504311752179" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-pag-maestra.css" crc="4031017155" ref="phone>marcas:phone>contactenos:phone>index:phone>distec"/>
+      <file name="master_c-pag-maestra.css" crc="85416702" ref="phone>noticias"/>
+      <file name="saf.css" crc="4186355486" ref="phone>saf"/>
+      <file name="tkh.css" crc="4080020038" ref="phone>tkh"/>
+      <file name="xmart.css" crc="4237158672" ref="phone>xmart"/>
+      <file name="repeatit.css" crc="3949740743" ref="phone>repeatit"/>
+      <file name="productos.css" crc="3842121967" ref="phone>productos"/>
+      <file name="marcas.css" crc="174949271" ref="phone>marcas"/>
+      <file name="noticias.css" crc="4023633623" ref="phone>noticias"/>
+      <file name="contactenos.css" crc="20545228" ref="phone>contactenos"/>
+      <file name="index.css" crc="189695031" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="4097404521" ref="phone>index"/>
+      <file name="distec.css" crc="4165063650" ref="phone>distec"/>
+      <file name="cambium.css" crc="3775310068" ref="phone>cambium"/>
+      <file name="guest.css" crc="3901704882" ref="phone>guest"/>
+      <file name="proxim.css" crc="4016271396" ref="phone>proxim"/>
+    </folder>
+    <file name="index.html" crc="280328411" seo="true" mt="1504311986166" redirect="true"/>
+    <file name="distec.html" crc="67397316" seo="true" mt="1504311986166" redirect="true"/>
+    <file name="productos.html" crc="4241220068" seo="true" mt="1504312056530" redirect="true"/>
+    <file name="cambium.html" crc="47118293" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="guest.html" crc="359724590" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="proxim.html" crc="4103285299" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="saf.html" crc="377026826" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="tkh.html" crc="4219115806" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="xmart.html" crc="4118722676" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="repeatit.html" crc="432279719" seo="true" mt="1504066933285" redirect="true"/>
+    <file name="marcas.html" crc="326985695" seo="true" mt="1504313267242" redirect="true"/>
+    <file name="noticias.html" crc="4111202249" seo="true" mt="1504312021514" redirect="true"/>
+    <file name="contactenos.html" crc="60080898" seo="true" mt="1504311986166" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="158655146" seo="true" mt="1504311599773" redirect="true"/>
+  <file name="distec.html" crc="183998530" seo="true" mt="1504311599773" redirect="true"/>
+  <file name="marcas.html" crc="3821192367" seo="true" mt="1504311599773" redirect="true"/>
+  <file name="noticias.html" crc="4178304188" seo="true" mt="1504311655714" redirect="true"/>
+  <file name="contactenos.html" crc="4020219517" seo="true" mt="1504311599773" redirect="true"/>
+  <file name="productos.html" crc="309528411" seo="true" mt="1504311701421" redirect="true"/>
+  <file name="cambium.html" crc="82330352" seo="true" mt="1504062649889" redirect="true"/>
+  <file name="guest.html" crc="3833886204" seo="true" mt="1504062650018" redirect="true"/>
+  <file name="proxim.html" crc="3836332872" seo="true" mt="1504062650105" redirect="true"/>
+  <file name="saf.html" crc="179533275" seo="true" mt="1504062650186" redirect="true"/>
+  <file name="tkh.html" crc="39731389" seo="true" mt="1504062650369" redirect="true"/>
+  <file name="xmart.html" crc="4201185682" seo="true" mt="1504062650453" redirect="true"/>
+  <file name="repeatit.html" crc="145025493" seo="true" mt="1504062650543" redirect="true"/>
+</manifest>
